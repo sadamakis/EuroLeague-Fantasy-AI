@@ -1,0 +1,157 @@
+{
+  "team": "velotrome_subs",
+  "round": 20,
+  "capacity": 109.9,
+  "adjusted": false,
+  "expected_points": 162.45,
+  "captain": {
+    "first": "Maledon Theo",
+    "first_turn": "T1",
+    "fallback": "Wright Moses",
+    "fallback_turn": "T2",
+    "switch_if_below": 24.2,
+    "expected_captain_score": 27.52
+  },
+  "captain_alternative": {
+    "first": "Tubelis Azuolas",
+    "first_turn": "T1",
+    "fallback": "Wright Moses",
+    "fallback_turn": "T2",
+    "switch_if_below": 24.2,
+    "expected_captain_score": 24.69
+  },
+  "roster": [
+    {
+      "id": "BS2705MW",
+      "name": "Wright Moses",
+      "group": "C",
+      "club": "MIL",
+      "turn": "T2",
+      "slot": "Starter",
+      "captain": true,
+      "cost": 17.7,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS2144TM",
+      "name": "Maledon Theo",
+      "group": "G",
+      "club": "RMB",
+      "turn": "T1",
+      "slot": "Starter",
+      "captain": false,
+      "cost": 15.4,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS2817AD",
+      "name": "Diarra Aliou",
+      "group": "C",
+      "club": "VIR",
+      "turn": "T2",
+      "slot": "Starter",
+      "captain": false,
+      "cost": 14.3,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS2869AT",
+      "name": "Tubelis Azuolas",
+      "group": "F",
+      "club": "ZAL",
+      "turn": "T1",
+      "slot": "Starter",
+      "captain": false,
+      "cost": 13.9,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS2720EF",
+      "name": "Fournier Evan",
+      "group": "G",
+      "club": "OLY",
+      "turn": "T2",
+      "slot": "Starter",
+      "captain": false,
+      "cost": 11.6,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS2347TS",
+      "name": "Sedekerskis Tadas",
+      "group": "F",
+      "club": "BKN",
+      "turn": "T1",
+      "slot": "6th",
+      "captain": false,
+      "cost": 10.3,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS2048DD",
+      "name": "Davidovac Dejan",
+      "group": "F",
+      "club": "CZT",
+      "turn": "T2",
+      "slot": "Bench",
+      "captain": false,
+      "cost": 5.2,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS3018MH",
+      "name": "Huertas Marcelinho",
+      "group": "G",
+      "club": "DUB",
+      "turn": "T1",
+      "slot": "Bench",
+      "captain": false,
+      "cost": 5.7,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS2823CF",
+      "name": "Frisch Clement",
+      "group": "F",
+      "club": "BKN",
+      "turn": "T1",
+      "slot": "Bench",
+      "captain": false,
+      "cost": 4.9,
+      "price_status": "Screening estimate",
+      "availability": "Not listed as injured"
+    },
+    {
+      "id": "BS2145VM",
+      "name": "Marinkovic Vanja",
+      "group": "G",
+      "club": "PAR",
+      "turn": "T1",
+      "slot": "Bench",
+      "captain": false,
+      "cost": 4.3,
+      "price_status": "Screening estimate",
+      "availability": "Unresolved"
+    },
+    {
+      "id": "HC_HTA",
+      "name": "Coach HTA",
+      "group": "HC",
+      "club": "HTA",
+      "turn": "T1",
+      "slot": "Coach",
+      "captain": false,
+      "cost": 6.6,
+      "price_status": "Screening estimate",
+      "availability": "Cleared"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+CHECKLIST: SPECIAL ROUNDS AND WHAT TO CHECK
+
+You don't need to remember when these apply. The answer has a section called
+"Checks for this round". If it names something, find it below. If the section
+is missing, nothing special applies.
+
+The normal steps for every round are in START-HERE.txt.
+
+
+UNLIMITED TRADES
+
+1. Check that the trade screen in the game shows more than 4 trades.
+2. Check that ChatGPT's answer isn't limited to 4 trades.
+3. Look for the "Simpler plan" line. If fewer trades score almost the same,
+   make fewer.
+4. The limit returns in the next round, so the team must last. Send:
+
+   Which players in this team have a difficult next round or a doubtful role?
+   Suggest alternatives that suit the next two rounds as well.
+
+5. Check the live price of every player you buy. There are more of them.
+
+
+A GAME MOVED TO ANOTHER DATE
+
+1. In the game, check whether players from those two clubs score points in
+   this round. Look for a notice, or at what their cards show.
+2. If they do score, change nothing. The script never makes them captain,
+   because it is unclear when their points count.
+3. If they don't score, send:
+
+   Players in moved games score 0 this round. Run it again with --moved-zero.
+
+4. If you can't find out, don't buy anyone from those clubs. Send:
+
+   Avoid buying players and coaches from the clubs in the moved game. Run it
+   again with --avoid and their names.
+
+5. "Refresh and build.bat" may say that an earlier game was moved. Don't wait
+   for that game.
+
+
+SHORT BREAK BETWEEN ROUNDS
+
+1. Run "Refresh and build.bat" after the last game of the round, or the next
+   morning. Check when the first game starts.
+2. Websites may still show old prices. Check every price in the game.
+3. Check the news once more just before the first game. Tired players are
+   sometimes rested.
+
+
+LAST ROUND OF THE REGULAR SEASON
+
+1. There is no next round, so choose only for this one.
+2. Clubs with nothing left to play for may rest their best players. Send:
+
+   Search for news about players being rested in the last round, for my team
+   and for everyone you suggest.
+
+3. The playoffs may have other rules. Read them in the game first. The script
+   was not built for the playoffs.
+
+
+AFTER ROUND 23, AND AGAIN AFTER ROUND 30: RETEST (OPTIONAL)
+
+You can skip this. If you do, nothing changes: every round works exactly as
+before, with the same steps and the same method. You can also do it later.
+
+This checks whether the second opinion or the scorecard has become good enough
+to pick the trades. Today only the main projection picks them.
+
+1. Wait until the round is finished.
+2. Double-click "Refresh and build.bat" and wait for DONE.
+3. Double-click "Retest.bat". It can take 5 to 15 minutes. Leave it open.
+4. Read the result on the screen. It is also saved in state\retest_result.txt.
+5. Follow the part called WHAT TO DO:
+   - NOT PASSED: change nothing.
+   - PASSED: it tells you which word to change in which file.
+6. If anything is unclear, upload retest_result.txt to ChatGPT and send:
+
+   Explain this result in plain words. Should I change anything? Follow the
+   rule in the file and don't invent a new one.
+
+7. Look back at your own results too. Upload the newest zip from packs\ChatGPT
+   with your notes or screenshots, and send:
+
+   Follow workflows/review.md. Judge my last rounds: which decisions were good
+   or bad given what we knew before the games, and is there a repeated mistake?
+
+Don't change the method because of one good or bad round.
+
+
+BEFORE A NEW SEASON
+
+1. The folder doesn't work for a new season until it is updated: season number,
+   clubs, trade rules and rounds. Upload the newest zip to ChatGPT and send:
+
+   Read README.md, section Open items. Update this folder for the new season
+   and give me the changed files.
+
+2. Round 1 isn't automated, because there are no games to learn from yet.
+3. In Rounds 1 to 5 the script uses special rules by itself.

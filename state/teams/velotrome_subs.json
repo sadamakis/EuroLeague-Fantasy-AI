@@ -1,0 +1,97 @@
+{
+ "_note": "From the Round 20 trade screen of 24 Dec 2026. Credits 0/109.9 equals the sum of the prices, so cash is 0. Trades 0/4: none used.",
+ "team": "VeloTrome Subs",
+ "round": 20,
+ "cash": 0.0,
+ "trades_left": 4,
+ "assets": [
+  {
+   "name": "Diarra",
+   "club": "VIR",
+   "group": "C",
+   "sell": 14.3,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "name": "Milutinov",
+   "club": "OLY",
+   "group": "C",
+   "sell": 12.4,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "name": "Tubelis",
+   "club": "ZAL",
+   "group": "F",
+   "sell": 13.9,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "name": "Jones",
+   "club": "PAR",
+   "group": "G",
+   "sell": 17.0,
+   "slot": "Starter",
+   "captain": true
+  },
+  {
+   "name": "Huertas",
+   "club": "DUB",
+   "group": "G",
+   "sell": 5.7,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "name": "Sedekerskis",
+   "club": "KBA",
+   "group": "F",
+   "sell": 10.3,
+   "slot": "6th",
+   "captain": false
+  },
+  {
+   "name": "Marinkovic",
+   "club": "PAR",
+   "group": "G",
+   "sell": 4.3,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "name": "Fournier",
+   "club": "OLY",
+   "group": "G",
+   "sell": 11.6,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "name": "Ricci",
+   "club": "MIL",
+   "group": "F",
+   "sell": 4.4,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "name": "Davidovac",
+   "club": "CZV",
+   "group": "F",
+   "sell": 5.2,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "name": "Bartzokas",
+   "club": "OLY",
+   "group": "HC",
+   "sell": 10.8,
+   "slot": "Coach",
+   "captain": false
+  }
+ ]
+}

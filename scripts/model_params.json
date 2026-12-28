@@ -1,0 +1,14 @@
+{
+  "_source": "Fitted by backtest.py on 2024-25, 2025-26 and 2026-27 through Round 18. EXPERIMENTAL: used only for central_adj, except price_prior, which the main projection uses for players with under 5 games.",
+  "trades_picked_by": "main",
+  "min_games_for_season_rate": 3,
+  "min_games_for_adjustment": 5,
+  "margin_sd": 12.1,
+  "matchup_shrink_games": 40,
+  "matchup_cap_points": 2.0,
+  "adjustment": {"matchup": 0.356, "team_margin": 0.056, "last5_form": 0.146, "price_intercept": 0.215, "price_gap": 0.47},
+  "minutes": {"one": -0.176, "dm5": 0.177, "dm3": 0.142, "dlast": 0.122, "s_miss": 0.043, "s_new": 0.047, "s_back": -0.017, "exp_margin": 0.004, "weight": 0.785},
+  "scorecard": {"minutes": 1.5, "matchup_low": -0.44, "matchup_high": 0.41, "points_allowed": 4, "margin": 5, "home_edge": 3.1, "good_week": 2, "bad_week": -2},
+  "price_rule": {"score": 0.0415, "price": -0.0686, "intercept": 0.203, "minimum": 4.0},
+  "price_prior": {"intercept": -2.98, "slope": 1.248, "worth_games": 5}
+}

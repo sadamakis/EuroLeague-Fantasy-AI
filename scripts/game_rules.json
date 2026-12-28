@@ -1,0 +1,21 @@
+{
+  "season": 2027,
+  "season_label": "2026-27",
+  "api_season": "E2026",
+  "roster": {"G": 4, "F": 4, "C": 2, "HC": 1},
+  "full_score_slots": 6,
+  "bench_pct": 0.5,
+  "finished_bench_can_move_up": true,
+  "win_bonus_pct": 0.10,
+  "captain_multiplier": 2,
+  "starting_five": {"G": [1, 4], "F": [1, 4], "C": [0, 2]},
+  "normal_trades_per_round": 4,
+  "unlimited_trade_rounds": [19, 23],
+  "retest_after_rounds": [23, 30],
+  "early_season_last_round": 5,
+  "preferred_max_per_club": 2,
+  "coach_points": {
+    "win_21_plus": 25, "win_11_20": 20, "win_1_10_or_ot": 10,
+    "loss_1_10_or_ot": -5, "loss_11_20": -10, "loss_21_plus": -20
+  }
+}

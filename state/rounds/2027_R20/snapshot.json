@@ -1,0 +1,19 @@
+{
+  "taken_at": "2026-12-24T17:54:24-05:00",
+  "sources": {
+    "official_fixtures": "ok",
+    "players": "ok (360 rows)",
+    "matchup": "ok (1200 rows)",
+    "coaches": "ok (80 rows)",
+    "prices": "ok",
+    "injuries": "ok (148 rows)",
+    "domestic": "ok (538 rows)",
+    "news": "ok (Eurohoops 100 articles, Sportando 60 articles, BasketNews 10 articles; 879 player mentions)",
+    "rotowire": "BLOCKED (SSLError)"
+  },
+  "round": 20,
+  "last_complete_round": 19,
+  "matchup_through_round": 19,
+  "matchup_current": true,
+  "price_note": null
+}

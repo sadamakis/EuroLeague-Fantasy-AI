@@ -1,0 +1,78 @@
+EUROLEAGUE FANTASY WITH CHATGPT
+
+
+ONCE, ON YOUR LAPTOP
+
+1. Right-click EuroLeague-Fantasy.zip and choose Extract All.
+
+2. Install Python from https://www.python.org/downloads/
+
+3. Open the extracted folder that contains AGENT.md.
+   Click the address bar, type cmd and press Enter.
+
+4. Paste this line and press Enter. Wait until it finishes.
+
+   py -m pip install -r requirements.txt
+
+
+BEFORE EACH ROUND
+
+1. Double-click "Refresh and build.bat". Wait for DONE (about 3 minutes).
+   If Windows warns you, click More info, then Run anyway.
+
+2. In the game, open the trade screen and take a screenshot of the full team.
+   It must show all 10 players, the coach, every price, CREDITS and TRADES.
+   If it doesn't fit, take two.
+
+3. Open ChatGPT and start a new chat.
+
+4. Click + and add:
+   - the zip in the folder packs\ChatGPT (do not unzip it)
+   - your screenshots
+
+5. Open PROMPT.txt in packs\ChatGPT. Copy all of it, paste it into the chat
+   and send.
+
+6. Check the end of the answer. It lists the team it read from your
+   screenshots. If anything is wrong, correct it and ask it to run again.
+
+7. In the game, look up the prices of the players and coach it suggests.
+   If they match the answer, go to step 8. If not, send them with this message:
+
+   Here are the live prices. Run everything again with them.
+
+8. Read "Checks for this round", if the answer has it. CHECKLIST.txt says what
+   to do for each one.
+
+9. Make the trades in the game.
+
+
+YOUR SECOND TEAM, VELOTROME SUBS
+
+Finish VeloTrome first. Then, in the same chat:
+
+1. Take the same trade screen screenshot for VeloTrome Subs.
+
+2. Click + and add only that screenshot. You don't need the zip again.
+
+3. Open PROMPT-SECOND-TEAM.txt in packs\ChatGPT. Copy all of it, paste it
+   into the chat and send.
+
+4. Check the team, the prices, the shared players and the captains. Then make
+   the trades.
+
+
+BETWEEN TURNS
+
+1. Take a screenshot of your team with the points so far.
+
+2. Send it in the same chat with this message. For your second team, do the
+   same and start with "This is VeloTrome Subs."
+
+   Turn 1 is finished, here is my team with scores. Follow the between-turns
+   rules: should I change my lineup or captain?
+
+
+OPTIONAL, AFTER ROUND 23 AND AGAIN AFTER ROUND 30
+
+Open CHECKLIST.txt and follow "RETEST". If you skip it, nothing changes.

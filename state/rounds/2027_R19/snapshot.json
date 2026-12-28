@@ -1,0 +1,15 @@
+{
+  "taken_at": "2026-12-23T10:40:47-05:00",
+  "sources": {
+    "official_fixtures": "ok",
+    "players": "ok (360 rows)",
+    "matchup": "ok (1200 rows)",
+    "coaches": "ok (80 rows)",
+    "injuries": "ok (147 rows)",
+    "rotowire": "BLOCKED (SSLError)"
+  },
+  "round": 19,
+  "last_complete_round": 18,
+  "matchup_through_round": 18,
+  "matchup_current": true
+}

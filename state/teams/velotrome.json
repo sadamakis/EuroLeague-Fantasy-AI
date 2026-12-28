@@ -1,0 +1,97 @@
+{
+ "_note": "Names, clubs and slots from the Round 19 screenshot of 23 Dec 2026. Sell prices, cash and trades left were not visible. Replace with a new screenshot before Round 20. null = not visible.",
+ "team": "VeloTrome",
+ "round": 20,
+ "cash": null,
+ "trades_left": null,
+ "assets": [
+  {
+   "name": "Wright",
+   "club": "MIL",
+   "group": "C",
+   "sell": null,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "name": "Clyburn",
+   "club": "FBT",
+   "group": "F",
+   "sell": null,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "name": "Vezenkov",
+   "club": "OLY",
+   "group": "F",
+   "sell": null,
+   "slot": "Starter",
+   "captain": true
+  },
+  {
+   "name": "Jones",
+   "club": "CZV",
+   "group": "G",
+   "sell": null,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "name": "Maledon",
+   "club": "RMB",
+   "group": "G",
+   "sell": null,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "name": "Kamenjas",
+   "club": "KBA",
+   "group": "C",
+   "sell": null,
+   "slot": "6th",
+   "captain": false
+  },
+  {
+   "name": "Cavaliere",
+   "club": "PBB",
+   "group": "F",
+   "sell": null,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "name": "Cardenas",
+   "club": "VBC",
+   "group": "G",
+   "sell": null,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "name": "Lighty",
+   "club": "ASV",
+   "group": "F",
+   "sell": null,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "name": "Washington",
+   "club": "ASV",
+   "group": "G",
+   "sell": null,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "name": "Navarro",
+   "club": "CZV",
+   "group": "HC",
+   "sell": null,
+   "slot": "Coach",
+   "captain": false
+  }
+ ]
+}

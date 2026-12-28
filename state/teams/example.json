@@ -1,0 +1,109 @@
+{
+ "_note": "EXAMPLE ONLY: invented team. Copy to team1.json and replace with your screenshot. After a turn, add \"score\": 18.7 to players who have finished.",
+ "round": 20,
+ "cash": 1.5,
+ "trades_used": 0,
+ "trades_allowed": null,
+ "seen_at": "",
+ "assets": [
+  {
+   "id": "BS2729CJ",
+   "name": "Jones Carlik",
+   "club": "PAR",
+   "group": "G",
+   "sell": 16.4,
+   "slot": "Starter",
+   "captain": true
+  },
+  {
+   "id": "BS2686KN",
+   "name": "Nunn Kendrick",
+   "club": "PAO",
+   "group": "G",
+   "sell": 13.8,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "id": "BS2718AF",
+   "name": "Feliz Andres",
+   "club": "RMB",
+   "group": "G",
+   "sell": 10.2,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "id": "BS2720EF",
+   "name": "Fournier Evan",
+   "club": "OLY",
+   "group": "G",
+   "sell": 11.8,
+   "slot": "6th",
+   "captain": false
+  },
+  {
+   "id": "BS2205SS",
+   "name": "Shields Shavon",
+   "club": "FNB",
+   "group": "F",
+   "sell": 13.7,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "id": "BS2980DS",
+   "name": "Saric Dario",
+   "club": "EFS",
+   "group": "F",
+   "sell": 14.8,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "id": "BS2154NM",
+   "name": "Mirotic Nikola",
+   "club": "VAL",
+   "group": "F",
+   "sell": 11.2,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "id": "BS2444KT",
+   "name": "Taylor Kameron",
+   "club": "VAL",
+   "group": "F",
+   "sell": 12.2,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "id": "BS2132ML",
+   "name": "Lessort Mathias",
+   "club": "PAO",
+   "group": "C",
+   "sell": 15.2,
+   "slot": "Starter",
+   "captain": false
+  },
+  {
+   "id": "BS2220WT",
+   "name": "Tavares Walter",
+   "club": "RMB",
+   "group": "C",
+   "sell": 14.4,
+   "slot": "Bench",
+   "captain": false
+  },
+  {
+   "id": "HC_MIL",
+   "name": "Coach MIL",
+   "club": "MIL",
+   "group": "HC",
+   "sell": 5.4,
+   "slot": "Coach",
+   "captain": false
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+﻿club,date,competition,game,score,played
+ASV,2026-09-27,France,Cholet - ASVEL,97-85,True
+ASV,2026-10-04,France,Gravelines - ASVEL,70-65,True
+ASV,2026-10-11,France,ASVEL - Roanne,96-77,True
+ASV,2026-10-17,France,Limoges - ASVEL,97-94,True
+ASV,2026-10-25,France,ASVEL - Nancy,78-74,True
+ASV,2026-11-01,France,Saint Quentin - ASVEL,94-99,True
+ASV,2026-11-07,France,ASVEL - Pau-Lacq-Orthez,106-97,True
+ASV,2026-11-15,France,Le Mans - ASVEL,93-109,True
+ASV,2026-11-22,France,ASVEL - Bourg,91-101,True
+ASV,2026-12-06,France,Strasbourg - ASVEL,90-87,True
+ASV,2026-12-13,France,ASVEL - Paris,89-108,True
+ASV,2026-12-20,France,ASVEL - Nanterre,80-74,True
+ASV,2026-12-26,France,ASVEL - Dijon,,False
+ASV,2026-12-28,France,Chalon/Saone - ASVEL,,False
+ASV,2027-01-10,France,Boulazac - ASVEL,,False
+ASV,2027-01-17,France,Paris - ASVEL,,False
+ASV,2027-01-24,France,ASVEL - Strasbourg,,False
+ASV,2027-01-31,France,Bourg - ASVEL,,False
+ASV,2027-02-07,France,ASVEL - Chalon/Saone,,False
+ASV,2027-02-14,France,ASVEL - Boulazac,,False
+ASV,2027-03-07,France,Nanterre - ASVEL,,False
+ASV,2027-03-14,France,ASVEL - Le Mans,,False
+ASV,2027-03-21,France,Pau-Lacq-Orthez - ASVEL,,False
+ASV,2027-03-28,France,ASVEL - Cholet,,False
+ASV,2027-04-03,France,Dijon - ASVEL,,False
+ASV,2027-04-10,France,ASVEL - Gravelines,,False
+ASV,2027-04-17,France,Roanne - ASVEL,,False
+ASV,2027-04-27,France,ASVEL - Limoges,,False
+BAY,2026-09-20,Germany,Bayern - Bamberg,108-72,True
+BAY,2026-09-26,Germany,Bayern - ALBA,95-61,True
+BAY,2026-10-04,Germany,Bayern - Oldenburg,113-60,True
+BAY,2026-10-10,Germany,Chemnitz - Bayern,87-83,True
+BAY,2026-10-18,Germany,Bayern - Hamburg,85-63,True
+BAY,2026-10-25,Germany,Bayern - Hamburg,96-77,True
+BAY,2026-11-01,Germany,Bayern - Rostock,67-69,True
+BAY,2026-11-03,Germany,Bayern - Braunschweig,108-66,True
+BAY,2026-11-08,Germany,Wuerzburg - Bayern,94-73,True
+BAY,2026-11-15,Germany,Bayern - Weissenfels,91-61,True
+BAY,2026-11-22,Germany,ALBA - Bayern,90-79,True
+BAY,2026-12-06,Germany,Bayern - Bonn,78-72,True
+BAY,2026-12-12,Germany,Wuerzburg - Bayern,74-68,True
+BAY,2026-12-20,Germany,Jena - Bayern,97-65,True
+BAY,2026-12-26,Germany,Hagen - Bayern,,False
+BAY,2026-12-29,Germany,Bayern - Ludwigsburg,,False
+BAY,2027-01-03,Germany,Bayern - Ulm,,False
+BAY,2027-01-10,Germany,Frankfurt - Bayern,,False
+BAY,2027-01-17,Germany,Bayern - Vechta,,False
+BAY,2027-01-24,Germany,Braunschweig - Bayern,,False
+BAY,2027-01-31,Germany,Bayern - Wuerzburg,,False
+BAY,2027-02-09,Germany,Bayern - Hagen,,False
+BAY,2027-02-14,Germany,Bamberg - Bayern,,False
+BAY,2027-02-18,Germany,Bayern - Jena,,False
+BAY,2027-02-20,Germany,Bayern - Chemnitz,,False
+BAY,2027-03-07,Germany,Oldenburg - Bayern,,False
+BAY,2027-03-14,Germany,Bayern - Trier,,False
+BAY,2027-03-23,Germany,Ludwigsburg - Bayern,,False
+BAY,2027-03-29,Germany,Weissenfels - Bayern,,False
+BAY,2027-04-11,Germany,Hamburg - Bayern,,False
+BAY,2027-04-13,Germany,Bayern - Rostock,,False
+BAY,2027-04-25,Germany,Bonn - Bayern,,False
+BAY,2027-04-30,Germany,Ulm - Bayern,,False
+BES,2026-09-27,Turkey,Anadolu Efes - Besiktas,81-95,True
+BES,2026-10-05,Turkey,Besiktas - Trabzonspor,90-81,True
+BES,2026-10-11,Turkey,Turk Telekom - Besiktas,63-88,True
+BES,2026-10-18,Turkey,Besiktas - Galatasaray,83-80,True
+BES,2026-10-24,Turkey,Bahcesehir - Besiktas,96-100,True
+BES,2026-11-02,Turkey,Besiktas - Cayirova,93-76,True
+BES,2026-11-09,Turkey,Karsiyaka - Besiktas,83-84,True
+BES,2026-11-15,Turkey,Besiktas - Bursaspor,76-71,True
+BES,2026-11-22,Turkey,Besiktas - Fenerbahce,92-88,True
+BES,2026-12-07,Turkey,Bordo - Besiktas,87-80,True
+BES,2026-12-13,Turkey,Besiktas - Denizli,76-71,True
+BES,2026-12-20,Turkey,Erokspor - Besiktas,98-92,True
+BES,2026-12-25,Turkey,Besiktas - Korfez,,False
+BES,2027-01-01,Turkey,Petkim - Besiktas,,False
+BES,2027-01-08,Turkey,Besiktas - Tofas,,False
+BES,2027-01-15,Turkey,Besiktas - Anadolu Efes,,False
+BES,2027-01-22,Turkey,Trabzonspor - Besiktas,,False
+BES,2027-01-29,Turkey,Besiktas - Turk Telekom,,False
+BES,2027-02-05,Turkey,Galatasaray - Besiktas,,False
+BES,2027-02-12,Turkey,Besiktas - Bahcesehir,,False
+BES,2027-03-05,Turkey,Cayirova - Besiktas,,False
+BES,2027-03-12,Turkey,Besiktas - Karsiyaka,,False
+BES,2027-03-19,Turkey,Bursaspor - Besiktas,,False
+BES,2027-03-26,Turkey,Fenerbahce - Besiktas,,False
+BES,2027-04-02,Turkey,Besiktas - Bordo,,False
+BES,2027-04-09,Turkey,Denizli - Besiktas,,False
+BES,2027-04-16,Turkey,Besiktas - Erokspor,,False
+BES,2027-04-23,Turkey,Korfez - Besiktas,,False
+BES,2027-04-30,Turkey,Besiktas - Petkim,,False
+BKN,2026-09-27,Spain,Burgos SP - Baskonia,98-97,True
+BKN,2026-10-04,Spain,Baskonia - Girona,118-78,True
+BKN,2026-10-11,Spain,Baskonia - Joventut,93-73,True
+BKN,2026-10-18,Spain,Tenerife - Baskonia,77-82,True
+BKN,2026-10-25,Spain,Valencia - Baskonia,75-84,True
+BKN,2026-11-01,Spain,Baskonia - Manresa,106-83,True
+BKN,2026-11-07,Spain,Lleida - Baskonia,98-93,True
+BKN,2026-11-15,Spain,Baskonia - Real Madrid,84-98,True
+BKN,2026-11-22,Spain,Bilbao - Baskonia,80-84,True
+BKN,2026-12-06,Spain,Baskonia - Murcia,99-97,True
+BKN,2026-12-08,Spain,Baskonia - Obradoiro,86-77,True
+BKN,2026-12-13,Spain,Coruna - Baskonia,99-91,True
+BKN,2026-12-20,Spain,Baskonia - Andorra,100-81,True
+BKN,2026-12-27,Spain,Baskonia - Rio Breogan,,False
+BKN,2027-01-03,Spain,Barca - Baskonia,,False
+BKN,2027-01-06,Spain,Zaragoza - Baskonia,,False
+BKN,2027-01-10,Spain,Baskonia - Unicaja,,False
+BKN,2027-01-17,Spain,Manresa - Baskonia,,False
+BKN,2027-01-24,Spain,Obradoiro - Baskonia,,False
+BKN,2027-01-30,Spain,Baskonia - Bilbao,,False
+BKN,2027-02-07,Spain,Real Madrid - Baskonia,,False
+BKN,2027-02-13,Spain,Baskonia - Burgos SP,,False
+BKN,2027-03-06,Spain,Baskonia - Lleida,,False
+BKN,2027-03-14,Spain,Murcia - Baskonia,,False
+BKN,2027-03-20,Spain,Unicaja - Baskonia,,False
+BKN,2027-03-28,Spain,Baskonia - Zaragoza,,False
+BKN,2027-04-04,Spain,Baskonia - Valencia,,False
+BKN,2027-04-10,Spain,Andorra - Baskonia,,False
+BKN,2027-04-18,Spain,Girona - Baskonia,,False
+BKN,2027-04-25,Spain,Baskonia - Coruna,,False
+CZT,2026-09-27,ABA League,Borac CA - Crvena zvezda,,False
+CZT,2026-10-04,ABA League,FMP BG - Crvena zvezda,89-90,True
+CZT,2026-10-10,ABA League,Crvena zvezda - Buducnost,101-91,True
+CZT,2026-10-18,ABA League,Krka - Crvena zvezda,97-78,True
+CZT,2026-10-24,ABA League,Igokea - Crvena zvezda,81-80,True
+CZT,2026-11-01,ABA League,Crvena zvezda - Siroki,100-82,True
+CZT,2026-11-09,ABA League,Crvena zvezda - Slovan,91-80,True
+CZT,2026-11-15,ABA League,Crvena zvezda - Cedevita Ol.,94-83,True
+CZT,2026-11-22,ABA League,Crvena zvezda - Cibona,115-88,True
+CZT,2026-12-06,ABA League,Cedevita Ol. - Crvena zvezda,77-78,True
+CZT,2026-12-13,ABA League,Crvena zvezda - Borac CA,,False
+CZT,2026-12-20,ABA League,Crvena zvezda - FMP BG,97-77,True
+CZT,2026-12-27,ABA League,Slovan - Crvena zvezda,,False
+CZT,2027-01-03,ABA League,Cibona - Crvena zvezda,,False
+CZT,2027-01-10,ABA League,Crvena zvezda - Krka,,False
+CZT,2027-01-17,ABA League,Buducnost - Crvena zvezda,,False
+CZT,2027-01-24,ABA League,Crvena zvezda - Igokea,,False
+CZT,2027-01-31,ABA League,Siroki - Crvena zvezda,,False
+DUB,2026-09-27,ABA League,Dubai - Vienna,,False
+DUB,2026-10-04,ABA League,Ilirija - Dubai,85-70,True
+DUB,2026-10-11,ABA League,Cluj Napoca - Dubai,92-89,True
+DUB,2026-10-19,ABA League,Dubai - Derby,108-90,True
+DUB,2026-10-24,ABA League,Bosna - Dubai,93-83,True
+DUB,2026-11-02,ABA League,Dubai - Zadar,89-75,True
+DUB,2026-11-09,ABA League,Mega BG - Dubai,98-87,True
+DUB,2026-11-15,ABA League,Dubai - Spartak,93-75,True
+DUB,2026-11-22,ABA League,Partizan - Dubai,76-78,True
+DUB,2026-12-06,ABA League,Spartak - Dubai,82-80,True
+DUB,2026-12-13,ABA League,Dubai - Ilirija,86-72,True
+DUB,2026-12-20,ABA League,Vienna - Dubai,77-67,True
+DUB,2026-12-25,ABA League,Dubai - Bosna,,False
+DUB,2027-01-04,ABA League,Dubai - Cluj Napoca,,False
+DUB,2027-01-10,ABA League,Dubai - Mega BG,,False
+DUB,2027-01-18,ABA League,Derby - Dubai,,False
+DUB,2027-01-25,ABA League,Dubai - Partizan,,False
+DUB,2027-01-31,ABA League,Zadar - Dubai,,False
+EFS,2026-09-27,Turkey,Anadolu Efes - Besiktas,95-81,True
+EFS,2026-10-04,Turkey,Bordo - Anadolu Efes,85-79,True
+EFS,2026-10-11,Turkey,Anadolu Efes - Denizli,85-76,True
+EFS,2026-10-19,Turkey,Erokspor - Anadolu Efes,70-73,True
+EFS,2026-10-25,Turkey,Anadolu Efes - Korfez,93-77,True
+EFS,2026-11-02,Turkey,Petkim - Anadolu Efes,87-77,True
+EFS,2026-11-08,Turkey,Anadolu Efes - Tofas,87-93,True
+EFS,2026-11-15,Turkey,Fenerbahce - Anadolu Efes,75-77,True
+EFS,2026-11-22,Turkey,Trabzonspor - Anadolu Efes,77-70,True
+EFS,2026-12-06,Turkey,Anadolu Efes - Turk Telekom,86-79,True
+EFS,2026-12-12,Turkey,Galatasaray - Anadolu Efes,84-63,True
+EFS,2026-12-20,Turkey,Anadolu Efes - Bahcesehir,87-83,True
+EFS,2026-12-25,Turkey,Cayirova - Anadolu Efes,,False
+EFS,2027-01-01,Turkey,Anadolu Efes - Karsiyaka,,False
+EFS,2027-01-08,Turkey,Bursaspor - Anadolu Efes,,False
+EFS,2027-01-15,Turkey,Besiktas - Anadolu Efes,,False
+EFS,2027-01-22,Turkey,Anadolu Efes - Bordo,,False
+EFS,2027-01-29,Turkey,Denizli - Anadolu Efes,,False
+EFS,2027-02-05,Turkey,Anadolu Efes - Erokspor,,False
+EFS,2027-02-12,Turkey,Korfez - Anadolu Efes,,False
+EFS,2027-03-05,Turkey,Anadolu Efes - Petkim,,False
+EFS,2027-03-12,Turkey,Tofas - Anadolu Efes,,False
+EFS,2027-03-19,Turkey,Anadolu Efes - Fenerbahce,,False
+EFS,2027-03-26,Turkey,Anadolu Efes - Trabzonspor,,False
+EFS,2027-04-02,Turkey,Turk Telekom - Anadolu Efes,,False
+EFS,2027-04-09,Turkey,Anadolu Efes - Galatasaray,,False
+EFS,2027-04-16,Turkey,Bahcesehir - Anadolu Efes,,False
+EFS,2027-04-23,Turkey,Anadolu Efes - Cayirova,,False
+EFS,2027-04-30,Turkey,Karsiyaka - Anadolu Efes,,False
+FCB,2026-09-26,Spain,Barca - Coruna,119-101,True
+FCB,2026-10-04,Spain,Murcia - Barca,94-100,True
+FCB,2026-10-11,Spain,Barca - Valencia,89-86,True
+FCB,2026-10-18,Spain,Joventut - Barca,89-113,True
+FCB,2026-10-24,Spain,Barca - Zaragoza,99-81,True
+FCB,2026-11-01,Spain,Unicaja - Barca,92-89,True
+FCB,2026-11-08,Spain,Barca - Rio Breogan,99-91,True
+FCB,2026-11-15,Spain,Barca - Obradoiro,108-83,True
+FCB,2026-11-22,Spain,Tenerife - Barca,82-94,True
+FCB,2026-12-06,Spain,Girona - Barca,84-91,True
+FCB,2026-12-08,Spain,Barca - Lleida,105-75,True
+FCB,2026-12-13,Spain,Burgos SP - Barca,112-82,True
+FCB,2026-12-20,Spain,Bilbao - Barca,91-92,True
+FCB,2026-12-27,Spain,Barca - Real Madrid,,False
+FCB,2027-01-03,Spain,Barca - Baskonia,,False
+FCB,2027-01-08,Spain,Manresa - Barca,,False
+FCB,2027-01-10,Spain,Andorra - Barca,,False
+FCB,2027-01-17,Spain,Barca - Unicaja,,False
+FCB,2027-01-24,Spain,Barca - Joventut,,False
+FCB,2027-01-31,Spain,Zaragoza - Barca,,False
+FCB,2027-02-07,Spain,Barca - Tenerife,,False
+FCB,2027-02-14,Spain,Lleida - Barca,,False
+FCB,2027-03-07,Spain,Barca - Bilbao,,False
+FCB,2027-03-14,Spain,Rio Breogan - Barca,,False
+FCB,2027-03-21,Spain,Barca - Andorra,,False
+FCB,2027-03-28,Spain,Real Madrid - Barca,,False
+FCB,2027-04-04,Spain,Coruna - Barca,,False
+FCB,2027-04-11,Spain,Barca - Burgos SP,,False
+FCB,2027-04-18,Spain,Barca - Murcia,,False
+FCB,2027-04-25,Spain,Valencia - Barca,,False
+FNB,2026-09-27,Turkey,Bahcesehir - Fenerbahce,83-98,True
+FNB,2026-10-04,Turkey,Fenerbahce - Korfez,85-84,True
+FNB,2026-10-10,Turkey,Cayirova - Fenerbahce,100-85,True
+FNB,2026-10-18,Turkey,Fenerbahce - Petkim,77-82,True
+FNB,2026-10-25,Turkey,Karsiyaka - Fenerbahce,97-72,True
+FNB,2026-11-01,Turkey,Fenerbahce - Tofas,88-77,True
+FNB,2026-11-07,Turkey,Bursaspor - Fenerbahce,78-59,True
+FNB,2026-11-15,Turkey,Fenerbahce - Anadolu Efes,77-75,True
+FNB,2026-11-22,Turkey,Besiktas - Fenerbahce,88-92,True
+FNB,2026-12-06,Turkey,Fenerbahce - Trabzonspor,105-74,True
+FNB,2026-12-12,Turkey,Bordo - Fenerbahce,101-91,True
+FNB,2026-12-20,Turkey,Fenerbahce - Turk Telekom,72-70,True
+FNB,2026-12-25,Turkey,Denizli - Fenerbahce,,False
+FNB,2027-01-01,Turkey,Fenerbahce - Galatasaray,,False
+FNB,2027-01-08,Turkey,Erokspor - Fenerbahce,,False
+FNB,2027-01-15,Turkey,Fenerbahce - Bahcesehir,,False
+FNB,2027-01-22,Turkey,Korfez - Fenerbahce,,False
+FNB,2027-01-29,Turkey,Fenerbahce - Cayirova,,False
+FNB,2027-02-05,Turkey,Petkim - Fenerbahce,,False
+FNB,2027-02-12,Turkey,Fenerbahce - Karsiyaka,,False
+FNB,2027-03-05,Turkey,Tofas - Fenerbahce,,False
+FNB,2027-03-12,Turkey,Fenerbahce - Bursaspor,,False
+FNB,2027-03-19,Turkey,Anadolu Efes - Fenerbahce,,False
+FNB,2027-03-26,Turkey,Fenerbahce - Besiktas,,False
+FNB,2027-04-02,Turkey,Trabzonspor - Fenerbahce,,False
+FNB,2027-04-09,Turkey,Fenerbahce - Bordo,,False
+FNB,2027-04-16,Turkey,Turk Telekom - Fenerbahce,,False
+FNB,2027-04-23,Turkey,Fenerbahce - Denizli,,False
+FNB,2027-04-30,Turkey,Galatasaray - Fenerbahce,,False
+HTA,2026-10-11,Israel,H.Be'er Sheva - H.Tel-Aviv,95-82,True
+HTA,2026-10-18,Israel,H.Tel-Aviv - M.Ashdod,81-67,True
+HTA,2026-10-25,Israel,H.Tel-Aviv - H.Jerusalem,60-70,True
+HTA,2026-11-01,Israel,M.Tel-Aviv - H.Tel-Aviv,105-87,True
+HTA,2026-11-14,Israel,H.Tel-Aviv - Bnei Hertzeliya,78-71,True
+HTA,2026-11-21,Israel,H.Tel-Aviv - Kiryat Ata,85-60,True
+HTA,2026-12-05,Israel,I.Ness Ziona - H.Tel-Aviv,73-67,True
+HTA,2026-12-07,Israel,H.Eilat - H.Tel-Aviv,85-92,True
+HTA,2026-12-12,Israel,H.HaEmek - H.Tel-Aviv,72-74,True
+HTA,2026-12-19,Israel,M.Rishon - H.Tel-Aviv,86-78,True
+HTA,2026-12-27,Israel,H.Tel-Aviv - H.Galil Elyon,,False
+HTA,2027-01-03,Israel,H.Tel-Aviv - M.Ramat Gan,,False
+HTA,2027-01-10,Israel,H.Holon - H.Tel-Aviv,,False
+HTA,2027-01-17,Israel,H.Tel-Aviv - H.Eilat,,False
+HTA,2027-01-24,Israel,Bnei Hertzeliya - H.Tel-Aviv,,False
+HTA,2027-02-07,Israel,H.Tel-Aviv - H.HaEmek,,False
+HTA,2027-02-21,Israel,H.Tel-Aviv - I.Ness Ziona,,False
+HTA,2027-03-07,Israel,H.Jerusalem - H.Tel-Aviv,,False
+HTA,2027-03-14,Israel,H.Tel-Aviv - M.Tel-Aviv,,False
+HTA,2027-03-21,Israel,H.Galil Elyon - H.Tel-Aviv,,False
+HTA,2027-03-28,Israel,H.Tel-Aviv - M.Rishon,,False
+HTA,2027-04-04,Israel,H.Tel-Aviv - H.Be'er Sheva,,False
+HTA,2027-04-11,Israel,H.Tel-Aviv - H.Holon,,False
+HTA,2027-04-18,Israel,M.Ashdod - H.Tel-Aviv,,False
+HTA,2027-04-25,Israel,M.Ramat Gan - H.Tel-Aviv,,False
+MAC,2026-10-10,Israel,M.Tel-Aviv - H.Galil Elyon,120-93,True
+MAC,2026-10-18,Israel,M.Tel-Aviv - Kiryat Ata,116-89,True
+MAC,2026-10-24,Israel,M.Rishon - M.Tel-Aviv,90-93,True
+MAC,2026-11-01,Israel,M.Tel-Aviv - H.Tel-Aviv,87-105,True
+MAC,2026-11-14,Israel,M.Tel-Aviv - H.Jerusalem,77-82,True
+MAC,2026-11-21,Israel,M.Tel-Aviv - H.Holon,93-58,True
+MAC,2026-12-07,Israel,M.Ashdod - M.Tel-Aviv,91-76,True
+MAC,2026-12-13,Israel,M.Ramat Gan - M.Tel-Aviv,83-76,True
+MAC,2026-12-20,Israel,H.HaEmek - M.Tel-Aviv,90-97,True
+MAC,2026-12-27,Israel,M.Tel-Aviv - I.Ness Ziona,,False
+MAC,2027-01-03,Israel,H.Eilat - M.Tel-Aviv,,False
+MAC,2027-01-10,Israel,M.Tel-Aviv - Bnei Hertzeliya,,False
+MAC,2027-01-17,Israel,H.Galil Elyon - M.Tel-Aviv,,False
+MAC,2027-01-24,Israel,M.Tel-Aviv - M.Ashdod,,False
+MAC,2027-02-07,Israel,M.Tel-Aviv - H.Be'er Sheva,,False
+MAC,2027-02-21,Israel,Kiryat Ata - M.Tel-Aviv,,False
+MAC,2027-03-07,Israel,H.Holon - M.Tel-Aviv,,False
+MAC,2027-03-14,Israel,H.Tel-Aviv - M.Tel-Aviv,,False
+MAC,2027-03-21,Israel,M.Tel-Aviv - H.Eilat,,False
+MAC,2027-03-28,Israel,Bnei Hertzeliya - M.Tel-Aviv,,False
+MAC,2027-04-04,Israel,M.Tel-Aviv - M.Rishon,,False
+MAC,2027-04-11,Israel,H.Jerusalem - M.Tel-Aviv,,False
+MAC,2027-04-18,Israel,M.Tel-Aviv - M.Ramat Gan,,False
+MAC,2027-04-25,Israel,I.Ness Ziona - M.Tel-Aviv,,False
+MIL,2026-09-27,Italy,Milano - Trieste,83-79,True
+MIL,2026-10-05,Italy,Verona - Milano,72-75,True
+MIL,2026-10-11,Italy,Milano - Treviso,106-77,True
+MIL,2026-10-18,Italy,Napoli - Milano,98-82,True
+MIL,2026-10-25,Italy,Milano - Virtus BO,94-98,True
+MIL,2026-11-02,Italy,Cantu - Milano,95-82,True
+MIL,2026-11-08,Italy,Milano - Trento,88-86,True
+MIL,2026-11-15,Italy,Udine - Milano,83-70,True
+MIL,2026-11-22,Italy,Tortona - Milano,80-83,True
+MIL,2026-12-06,Italy,Milano - Scafati,95-77,True
+MIL,2026-12-13,Italy,Milano - Reggio Emilia,79-64,True
+MIL,2026-12-20,Italy,Venezia - Milano,85-90,True
+MIL,2026-12-27,Italy,Milano - Roma Max.,,False
+MIL,2027-01-03,Italy,Milano - Varese,,False
+MIL,2027-01-10,Italy,Roma Basket - Milano,,False
+MIL,2027-01-17,Italy,Milano - Napoli,,False
+MIL,2027-01-24,Italy,Virtus BO - Milano,,False
+MIL,2027-01-31,Italy,Scafati - Milano,,False
+MIL,2027-02-07,Italy,Milano - Venezia,,False
+MIL,2027-02-14,Italy,Roma Max. - Milano,,False
+MIL,2027-03-07,Italy,Milano - Tortona,,False
+MIL,2027-03-14,Italy,Trieste - Milano,,False
+MIL,2027-03-21,Italy,Milano - Udine,,False
+MIL,2027-03-27,Italy,Reggio Emilia - Milano,,False
+MIL,2027-04-04,Italy,Milano - Roma Basket,,False
+MIL,2027-04-11,Italy,Trento - Milano,,False
+MIL,2027-04-18,Italy,Varese - Milano,,False
+MIL,2027-04-25,Italy,Milano - Cantu,,False
+OLY,2026-10-04,Greece,Iraklis - Olympiacos,78-68,True
+OLY,2026-10-11,Greece,Olympiacos - Kolossos,99-83,True
+OLY,2026-10-18,Greece,Vikos I. - Olympiacos,79-68,True
+OLY,2026-10-25,Greece,Promitheas - Olympiacos,85-45,True
+OLY,2026-11-01,Greece,Olympiacos - Peristeri,91-62,True
+OLY,2026-11-08,Greece,Maroussi - Olympiacos,83-81,True
+OLY,2026-11-15,Greece,Aris - Olympiacos,78-100,True
+OLY,2026-11-22,Greece,Karditsa - Olympiacos,81-75,True
+OLY,2026-12-06,Greece,Lefkadas - Olympiacos,88-69,True
+OLY,2026-12-13,Greece,Olympiacos - PAOK,76-61,True
+OLY,2026-12-20,Greece,AEK - Olympiacos,75-67,True
+OLY,2026-12-27,Greece,Olympiacos - Mykonos,,False
+OLY,2027-01-04,Greece,Panathinaikos - Olympiacos,,False
+OLY,2027-01-10,Greece,Olympiacos - Vikos I.,,False
+OLY,2027-01-17,Greece,Kolossos - Olympiacos,,False
+OLY,2027-01-23,Greece,Olympiacos - Lefkadas,,False
+OLY,2027-01-31,Greece,Mykonos - Olympiacos,,False
+OLY,2027-02-07,Greece,Olympiacos - Iraklis,,False
+OLY,2027-02-14,Greece,Olympiacos - AEK,,False
+OLY,2027-03-07,Greece,Karditsa - Olympiacos,,False
+OLY,2027-03-14,Greece,Olympiacos - Maroussi,,False
+OLY,2027-03-21,Greece,PAOK - Olympiacos,,False
+OLY,2027-03-28,Greece,Olympiacos - Panathinaikos,,False
+OLY,2027-04-04,Greece,Olympiacos - Promitheas,,False
+OLY,2027-04-11,Greece,Peristeri - Olympiacos,,False
+OLY,2027-04-18,Greece,Olympiacos - Aris,,False
+PAO,2026-10-04,Greece,Panathinaikos - Vikos I.,103-74,True
+PAO,2026-10-10,Greece,Promitheas - Panathinaikos,84-59,True
+PAO,2026-10-18,Greece,Panathinaikos - Peristeri,95-75,True
+PAO,2026-10-24,Greece,Panathinaikos - Karditsa,78-64,True
+PAO,2026-11-01,Greece,Aris - Panathinaikos,91-101,True
+PAO,2026-11-08,Greece,AEK - Panathinaikos,83-74,True
+PAO,2026-11-15,Greece,Panathinaikos - Kolossos,78-73,True
+PAO,2026-11-21,Greece,Panathinaikos - Maroussi,85-72,True
+PAO,2026-12-06,Greece,Mykonos - Panathinaikos,89-72,True
+PAO,2026-12-13,Greece,Panathinaikos - Iraklis,100-93,True
+PAO,2026-12-20,Greece,Panathinaikos - Lefkadas,86-68,True
+PAO,2026-12-27,Greece,PAOK - Panathinaikos,,False
+PAO,2027-01-04,Greece,Panathinaikos - Olympiacos,,False
+PAO,2027-01-10,Greece,Maroussi - Panathinaikos,,False
+PAO,2027-01-17,Greece,Panathinaikos - Promitheas,,False
+PAO,2027-01-24,Greece,Panathinaikos - AEK,,False
+PAO,2027-01-31,Greece,Iraklis - Panathinaikos,,False
+PAO,2027-02-07,Greece,Panathinaikos - Lefkadas,,False
+PAO,2027-02-14,Greece,Peristeri - Panathinaikos,,False
+PAO,2027-03-07,Greece,Panathinaikos - Aris,,False
+PAO,2027-03-14,Greece,Kolossos - Panathinaikos,,False
+PAO,2027-03-21,Greece,Panathinaikos - Mykonos,,False
+PAO,2027-03-28,Greece,Olympiacos - Panathinaikos,,False
+PAO,2027-04-04,Greece,Karditsa - Panathinaikos,,False
+PAO,2027-04-11,Greece,Panathinaikos - PAOK,,False
+PAO,2027-04-18,Greece,Vikos I. - Panathinaikos,,False
+PAR,2026-09-27,ABA League,Partizan - Ilirija,,False
+PAR,2026-10-05,ABA League,Partizan - Mega BG,83-59,True
+PAR,2026-10-11,ABA League,Partizan - Vienna,99-78,True
+PAR,2026-10-18,ABA League,Bosna - Partizan,89-84,True
+PAR,2026-10-24,ABA League,Spartak - Partizan,82-80,True
+PAR,2026-11-02,ABA League,Partizan - Cluj Napoca,97-77,True
+PAR,2026-11-08,ABA League,Partizan - Derby,92-80,True
+PAR,2026-11-14,ABA League,Zadar - Partizan,74-81,True
+PAR,2026-11-22,ABA League,Partizan - Dubai,78-76,True
+PAR,2026-12-05,ABA League,Ilirija - Partizan,102-71,True
+PAR,2026-12-13,ABA League,Partizan - Spartak,,False
+PAR,2026-12-20,ABA League,Mega BG - Partizan,94-79,True
+PAR,2026-12-26,ABA League,Cluj Napoca - Partizan,,False
+PAR,2027-01-03,ABA League,Derby - Partizan,,False
+PAR,2027-01-09,ABA League,Vienna - Partizan,,False
+PAR,2027-01-18,ABA League,Partizan - Zadar,,False
+PAR,2027-01-25,ABA League,Dubai - Partizan,,False
+PAR,2027-01-31,ABA League,Partizan - Bosna,,False
+PRS,2026-09-27,France,Nancy - Paris,78-73,True
+PRS,2026-10-04,France,Le Mans - Paris,103-101,True
+PRS,2026-10-11,France,Paris - Strasbourg,98-84,True
+PRS,2026-10-18,France,Paris - Boulazac,90-75,True
+PRS,2026-10-25,France,Roanne - Paris,96-75,True
+PRS,2026-11-01,France,Paris - Chalon/Saone,116-112,True
+PRS,2026-11-03,France,Cholet - Paris,90-94,True
+PRS,2026-11-08,France,Paris - Bourg,107-77,True
+PRS,2026-11-14,France,Limoges - Paris,97-82,True
+PRS,2026-11-22,France,Paris - Gravelines,113-87,True
+PRS,2026-12-06,France,Pau-Lacq-Orthez - Paris,87-82,True
+PRS,2026-12-13,France,ASVEL - Paris,108-89,True
+PRS,2026-12-20,France,Paris - Dijon,97-68,True
+PRS,2026-12-26,France,Paris - Saint Quentin,,False
+PRS,2027-01-10,France,Nanterre - Paris,,False
+PRS,2027-01-17,France,Paris - ASVEL,,False
+PRS,2027-01-24,France,Dijon - Paris,,False
+PRS,2027-01-31,France,Boulazac - Paris,,False
+PRS,2027-02-07,France,Paris - Limoges,,False
+PRS,2027-02-14,France,Paris - Pau-Lacq-Orthez,,False
+PRS,2027-03-07,France,Saint Quentin - Paris,,False
+PRS,2027-03-14,France,Chalon/Saone - Paris,,False
+PRS,2027-03-21,France,Paris - Nancy,,False
+PRS,2027-03-28,France,Strasbourg - Paris,,False
+PRS,2027-04-03,France,Paris - Le Mans,,False
+PRS,2027-04-10,France,Paris - Cholet,,False
+PRS,2027-04-17,France,Gravelines - Paris,,False
+PRS,2027-04-27,France,Paris - Roanne,,False
+RMB,2026-09-27,Spain,Real Madrid - Unicaja,89-87,True
+RMB,2026-10-04,Spain,Obradoiro - Real Madrid,114-107,True
+RMB,2026-10-11,Spain,Real Madrid - Manresa,120-83,True
+RMB,2026-10-18,Spain,Real Madrid - Bilbao,119-84,True
+RMB,2026-10-25,Spain,Lleida - Real Madrid,122-86,True
+RMB,2026-11-01,Spain,Real Madrid - Burgos SP,90-79,True
+RMB,2026-11-08,Spain,Real Madrid - Murcia,90-71,True
+RMB,2026-11-15,Spain,Baskonia - Real Madrid,98-84,True
+RMB,2026-11-22,Spain,Real Madrid - Joventut,91-88,True
+RMB,2026-12-06,Spain,Real Madrid - Andorra,116-78,True
+RMB,2026-12-08,Spain,Coruna - Real Madrid,104-83,True
+RMB,2026-12-12,Spain,Rio Breogan - Real Madrid,126-104,True
+RMB,2026-12-20,Spain,Zaragoza - Real Madrid,90-84,True
+RMB,2026-12-27,Spain,Barca - Real Madrid,,False
+RMB,2027-01-02,Spain,Real Madrid - Tenerife,,False
+RMB,2027-01-04,Spain,Valencia - Real Madrid,,False
+RMB,2027-01-10,Spain,Real Madrid - Girona,,False
+RMB,2027-01-16,Spain,Burgos SP - Real Madrid,,False
+RMB,2027-01-24,Spain,Real Madrid - Coruna,,False
+RMB,2027-01-31,Spain,Murcia - Real Madrid,,False
+RMB,2027-02-07,Spain,Real Madrid - Baskonia,,False
+RMB,2027-02-14,Spain,Manresa - Real Madrid,,False
+RMB,2027-03-07,Spain,Real Madrid - Obradoiro,,False
+RMB,2027-03-14,Spain,Real Madrid - Valencia,,False
+RMB,2027-03-21,Spain,Girona - Real Madrid,,False
+RMB,2027-03-28,Spain,Real Madrid - Barca,,False
+RMB,2027-04-04,Spain,Joventut - Real Madrid,,False
+RMB,2027-04-11,Spain,Tenerife - Real Madrid,,False
+RMB,2027-04-18,Spain,Real Madrid - Rio Breogan,,False
+RMB,2027-04-25,Spain,Real Madrid - Lleida,,False
+VAL,2026-09-27,Spain,Valencia - Lleida,100-105,True
+VAL,2026-10-04,Spain,Zaragoza - Valencia,97-82,True
+VAL,2026-10-11,Spain,Barca - Valencia,86-89,True
+VAL,2026-10-18,Spain,Valencia - Murcia,116-93,True
+VAL,2026-10-25,Spain,Valencia - Baskonia,84-75,True
+VAL,2026-11-01,Spain,Andorra - Valencia,111-79,True
+VAL,2026-11-08,Spain,Burgos SP - Valencia,100-93,True
+VAL,2026-11-15,Spain,Valencia - Coruna,111-97,True
+VAL,2026-11-22,Spain,Valencia - Rio Breogan,129-111,True
+VAL,2026-12-06,Spain,Unicaja - Valencia,101-87,True
+VAL,2026-12-08,Spain,Joventut - Valencia,84-92,True
+VAL,2026-12-13,Spain,Manresa - Valencia,106-76,True
+VAL,2026-12-20,Spain,Valencia - Tenerife,91-97,True
+VAL,2026-12-27,Spain,Girona - Valencia,,False
+VAL,2027-01-02,Spain,Obradoiro - Valencia,,False
+VAL,2027-01-04,Spain,Valencia - Real Madrid,,False
+VAL,2027-01-10,Spain,Valencia - Bilbao,,False
+VAL,2027-01-17,Spain,Valencia - Andorra,,False
+VAL,2027-01-24,Spain,Rio Breogan - Valencia,,False
+VAL,2027-01-30,Spain,Coruna - Valencia,,False
+VAL,2027-02-07,Spain,Valencia - Joventut,,False
+VAL,2027-02-14,Spain,Valencia - Zaragoza,,False
+VAL,2027-03-07,Spain,Tenerife - Valencia,,False
+VAL,2027-03-14,Spain,Real Madrid - Valencia,,False
+VAL,2027-03-21,Spain,Valencia - Burgos SP,,False
+VAL,2027-03-28,Spain,Valencia - Girona,,False
+VAL,2027-04-04,Spain,Baskonia - Valencia,,False
+VAL,2027-04-11,Spain,Valencia - Obradoiro,,False
+VAL,2027-04-18,Spain,Bilbao - Valencia,,False
+VAL,2027-04-25,Spain,Valencia - Barca,,False
+VIR,2026-09-27,Italy,Varese - Virtus BO,90-69,True
+VIR,2026-10-04,Italy,Virtus BO - Roma Max.,98-89,True
+VIR,2026-10-11,Italy,Venezia - Virtus BO,93-86,True
+VIR,2026-10-18,Italy,Virtus BO - Scafati,108-83,True
+VIR,2026-10-25,Italy,Milano - Virtus BO,98-94,True
+VIR,2026-11-02,Italy,Virtus BO - Trieste,93-100,True
+VIR,2026-11-09,Italy,Virtus BO - Verona,95-81,True
+VIR,2026-11-15,Italy,Trento - Virtus BO,88-75,True
+VIR,2026-11-22,Italy,Virtus BO - Roma Basket,117-110,True
+VIR,2026-12-07,Italy,Treviso - Virtus BO,100-80,True
+VIR,2026-12-13,Italy,Virtus BO - Udine,90-78,True
+VIR,2026-12-20,Italy,Reggio Emilia - Virtus BO,107-78,True
+VIR,2026-12-27,Italy,Virtus BO - Tortona,,False
+VIR,2027-01-03,Italy,Napoli - Virtus BO,,False
+VIR,2027-01-10,Italy,Virtus BO - Cantu,,False
+VIR,2027-01-17,Italy,Scafati - Virtus BO,,False
+VIR,2027-01-24,Italy,Virtus BO - Milano,,False
+VIR,2027-01-31,Italy,Roma Max. - Virtus BO,,False
+VIR,2027-02-07,Italy,Virtus BO - Reggio Emilia,,False
+VIR,2027-02-14,Italy,Trieste - Virtus BO,,False
+VIR,2027-03-07,Italy,Virtus BO - Venezia,,False
+VIR,2027-03-14,Italy,Udine - Virtus BO,,False
+VIR,2027-03-21,Italy,Roma Basket - Virtus BO,,False
+VIR,2027-03-27,Italy,Virtus BO - Varese,,False
+VIR,2027-04-04,Italy,Verona - Virtus BO,,False
+VIR,2027-04-11,Italy,Virtus BO - Napoli,,False
+VIR,2027-04-18,Italy,Cantu - Virtus BO,,False
+VIR,2027-04-25,Italy,Virtus BO - Treviso,,False
+ZAL,2026-09-17,Lithuania,Gargzdai - Zalgiris,98-77,True
+ZAL,2026-09-20,Lithuania,Neptunas - Zalgiris,93-69,True
+ZAL,2026-09-27,Lithuania,Zalgiris - Siauliai,101-82,True
+ZAL,2026-10-04,Lithuania,Zalgiris - Lietkabelis,97-68,True
+ZAL,2026-10-11,Lithuania,Nevezis - Zalgiris,80-76,True
+ZAL,2026-10-18,Lithuania,Zalgiris - Taurages,96-76,True
+ZAL,2026-10-25,Lithuania,Zalgiris - Jonava,86-63,True
+ZAL,2026-11-02,Lithuania,Rytas - Zalgiris,94-89,True
+ZAL,2026-11-08,Lithuania,Juventus - Zalgiris,94-85,True
+ZAL,2026-11-15,Lithuania,Zalgiris - Neptunas,87-82,True
+ZAL,2026-11-22,Lithuania,Lietkabelis - Zalgiris,123-94,True
+ZAL,2026-12-06,Lithuania,Zalgiris - Rytas,98-91,True
+ZAL,2026-12-12,Lithuania,Taurages - Zalgiris,108-64,True
+ZAL,2026-12-20,Lithuania,Zalgiris - Nevezis,107-86,True
+ZAL,2026-12-26,Lithuania,Jonava - Zalgiris,,False
+ZAL,2027-01-17,Lithuania,Siauliai - Zalgiris,,False
+ZAL,2027-01-24,Lithuania,Zalgiris - Gargzdai,,False
+ZAL,2027-01-31,Lithuania,Zalgiris - Juventus,,False
+ZAL,2027-02-07,Lithuania,Zalgiris - Taurages,,False
+ZAL,2027-02-14,Lithuania,Nevezis - Zalgiris,,False
+ZAL,2027-02-17,Lithuania,Zalgiris - Jonava,,False
+ZAL,2027-03-07,Lithuania,Lietkabelis - Zalgiris,,False
+ZAL,2027-03-14,Lithuania,Neptunas - Zalgiris,,False
+ZAL,2027-03-21,Lithuania,Zalgiris - Rytas,,False
+ZAL,2027-03-29,Lithuania,Zalgiris - Siauliai,,False
+ZAL,2027-04-04,Lithuania,Zalgiris - Juventus,,False
+ZAL,2027-04-11,Lithuania,Gargzdai - Zalgiris,,False
+ZAL,2027-04-18,Lithuania,Rytas - Zalgiris,,False
+ZAL,2027-04-22,Lithuania,Taurages - Zalgiris,,False
+ZAL,2027-04-25,Lithuania,Zalgiris - Neptunas,,False
+ZAL,2027-04-28,Lithuania,Jonava - Zalgiris,,False
